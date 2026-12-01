@@ -1,4 +1,4 @@
-const CACHE_NAME = "islamic-app-hybrid-v1";
+const CACHE_NAME = "islamic-app-hybrid-v2";
 const CORE_ASSETS = [
   "./",
   "./index.html",
